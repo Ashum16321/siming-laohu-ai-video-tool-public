@@ -1,0 +1,18 @@
+﻿本工具包所含第三方组件来源
+
+1. yt-dlp
+项目：https://github.com/yt-dlp/yt-dlp
+版本：由官方 Releases 的 Windows 可执行文件提供。
+许可信息：https://github.com/yt-dlp/yt-dlp/blob/master/LICENSE
+
+2. FFmpeg Windows build
+构建项目：https://github.com/BtbN/FFmpeg-Builds
+FFmpeg 项目：https://ffmpeg.org/
+许可信息：https://ffmpeg.org/legal.html
+
+本工具包未修改上述可执行文件。各组件版权与许可归原项目所有。
+
+whisper.cpp：本地语音识别程序
+来源：https://github.com/ggml-org/whisper.cpp
+模型来源：https://huggingface.co/ggerganov/whisper.cpp
+请遵守其各自开源许可。

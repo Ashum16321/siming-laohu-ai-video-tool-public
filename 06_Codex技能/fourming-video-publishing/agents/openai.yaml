@@ -1,0 +1,7 @@
+interface:
+  display_name: "四明老胡视频内容工作流"
+  short_description: "从视频资料采集、字幕核查到公众号草稿与视频号审核交付"
+  default_prompt: "使用 $fourming-video-publishing 处理这个视频链接，先整理字幕和资料，再制作可审核的公众号文章或短视频交付包。"
+
+policy:
+  allow_implicit_invocation: true

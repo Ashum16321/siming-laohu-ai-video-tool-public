@@ -1,0 +1,18 @@
+四明老胡 AI 视频内容工作台 V1.3.0 配置说明
+
+一、建议先运行主菜单10“健康检查”
+健康检查会核对 yt-dlp、FFmpeg、Whisper、代理和 YouTube 身份验证，并把不含链接和密钥的净化日志保存到“诊断日志”。
+
+二、身份验证配置
+auth_mode=none：不读取登录态。公开视频也可能被 YouTube 要求登录。
+auth_mode=browser：读取本人浏览器登录态。
+auth_mode=cookie_file：读取指定 Netscape Cookie 文件。
+
+browser_cookie_source 支持 firefox、chrome、edge。浏览器必须完全关闭。
+Chrome 若出现 DPAPI/App-Bound Encryption 解密错误，应改用 Firefox 或经本人确认的受控 Cookie 文件，不要反复重试。
+Cookie 文件包含敏感登录信息，不要发送给他人，不要提交到 Git。
+
+三、失败分流
+登录验证、Cookie 解密、Cookie 过期或 PO Token 失败时，工具会停止并保存净化日志。
+无法恢复有效登录态时，使用菜单11处理已授权的本地视频或音频。
+工具不会绕过验证码、平台安全验证或版权限制。

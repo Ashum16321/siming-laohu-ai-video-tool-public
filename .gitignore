@@ -1,0 +1,46 @@
+# Downloaded third-party executables are installed locally.
+01_下载工具/yt-dlp.exe
+01_下载工具/ffmpeg/
+
+# User-generated media and analysis outputs are never committed.
+02_资料库/**/*
+!02_资料库/**/
+!02_资料库/**/.gitkeep
+
+# Whisper binaries/models are downloaded locally.
+05_语音识别/runtime/*
+!05_语音识别/runtime/.gitkeep
+05_语音识别/models/*.bin
+05_语音识别/models/*.part
+05_语音识别/temp/*
+!05_语音识别/temp/.gitkeep
+
+*.tmp
+*.log
+desktop.ini
+Thumbs.db
+# Generated Python caches and locally archived one-off publishers.
+__pycache__/
+*.py[cod]
+07_公众号发布工具/90_旧版脚本_可自行删除/
+
+# Cookie backups and third-party plugin directories are never committed.
+*.cookie-file-backup-*
+pot-provider/
+yt-dlp-plugins/
+
+# 私人工作文件与登录材料
+诊断日志/
+修复备份*/
+07_公众号发布工具/80_审核报告/
+*.env
+.env*
+*.pem
+*.key
+*cookies*.txt
+*Cookie*.txt
+*草稿回执*.json
+*.mp4
+*.mp3
+*.wav
+*.zip

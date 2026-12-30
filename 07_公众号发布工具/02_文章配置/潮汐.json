@@ -1,0 +1,25 @@
+{
+    "title":  "为什么每天的潮水总要晚一点？",
+    "digest":  "从引潮力、大潮小潮到海岸差异，读懂潮汐节律与海边安全。",
+    "html":  "../../02_资料库/08_公众号素材/潮汐/潮汐_公众号文章_HTML审核稿.html",
+    "cover":  "../../02_资料库/08_公众号素材/潮汐/assets/朔望月潮汐变化_中央气象署.png",
+    "receipt":  "../../02_资料库/08_公众号素材/潮汐/潮汐_微信公众号草稿回执.json",
+    "media_id":  "",
+    "source_url":  "",
+    "comments":  {
+                     "enabled":  true,
+                     "fans_only":  false
+                 },
+    "verification":  {
+                         "required_text":  [
+                                               "为什么每天的潮水总要晚一点？",
+                                               "潮汐与生活，比背概念更重要",
+                                               "四明老胡"
+                                           ],
+                         "color_markers":  [
+                                               "#164e63",
+                                               "#2a8b91"
+                                           ],
+                         "expected_image_count":  3
+                     }
+}
